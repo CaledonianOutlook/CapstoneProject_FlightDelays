@@ -1,0 +1,39 @@
+{
+    "model_name": "XGBoost",
+    "model_file": "xgboost.pkl",
+    "features": [
+        "YEAR",
+        "MONTH",
+        "DAY_OF_WEEK",
+        "IS_WEEKEND",
+        "DEP_HOUR",
+        "AIRLINE_CODE",
+        "ORIGIN",
+        "DEST",
+        "SEASON",
+        "TIME_OF_DAY",
+        "COVID_ERA",
+        "DISTANCE",
+        "CRS_ELAPSED_TIME"
+    ],
+    "target": "DELAY_15MIN",
+    "performance": {
+        "f1_score": 0.38794281239102973,
+        "recall": 0.635597347619226,
+        "roc_auc": 0.6874053092917936,
+        "accuracy": 0.6334333038899502,
+        "precision": 0.2791677293557225
+    },
+    "training_date": "2026-04-30 17:15:06",
+    "dataset_info": {
+        "total_samples": 2920860,
+        "training_samples": 1752516,
+        "validation_samples": 584172,
+        "test_samples": 584172,
+        "delay_rate": 0.1827759632437022
+    },
+    "preprocessing": {
+        "scaler_file": "scaler.pkl",
+        "label_encoders_file": "label_encoders.pkl"
+    }
+}
